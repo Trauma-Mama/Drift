@@ -1,12 +1,12 @@
 # Using Drift 1.3
 
-Drift is an offline sound player for Windows 11 x64. It generates seven sounds as you listen. One executable, no installer, no account and no audio downloads.
+Drift is a free tinnitus masking app for Windows 11 x64. It generates background sounds on your PC and works offline. You can choose one sound, mix two together or compare them before you decide.
 
 ![Drift in Sensitive Mode](images/controls.png)
 
 ## Open Drift
 
-Download the executable from [Releases](https://github.com/Trauma-Mama/Drift/releases) or build it from source using the steps below.
+Download [Drift.exe](https://github.com/Trauma-Mama/Drift/releases/latest/download/Drift.exe) or build it from source using the steps below. The download is unsigned and needs no installer.
 
 1. If another copy is running, choose **Quit Drift** in its tray menu when you're ready. Otherwise a second launch opens the older copy's controls.
 2. Keep `Drift.exe` in a folder you intend to use. **The first normal launch registers Drift to start at sign-in.** A previous startup opt-out carries over. To try it without automatic registration, run `.\Drift.exe --portable` from PowerShell. Both modes use your local preferences.

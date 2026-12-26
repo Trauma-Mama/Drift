@@ -1,6 +1,6 @@
 # Drift 1.3 QA report
 
-**Version 1.3.0 prerelease** · Windows 11 x64 · 26 December 2026
+**Version 1.3.0** · Windows 11 x64 · 26 December 2026
 
 All audio verification used generated sample data or a substituted device. No sound was played through a physical device. Source review, silent automation and a release rebuild cover the scenarios below. Real listening, comfort and Windows hardware integration remain separate checks.
 
