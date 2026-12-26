@@ -1,0 +1,275 @@
+===== release.txt =====
+drift.c
+panel.c
+options.c
+player.c
+startup.c
+settings.c
+Generating Code...
+sound_test.c
+Rate 48000 Hz
+  Preset 0, RMS at 10 / 100: -42.27 / -25.52 dBFS, peak 0.1881, roughness 0.14 to 0.28
+  Preset 1, RMS at 10 / 100: -42.43 / -25.54 dBFS, peak 0.1747, roughness 0.51 to 0.94
+  Preset 2, RMS at 10 / 100: -42.16 / -25.35 dBFS, peak 0.1902, roughness 0.29 to 0.57
+  Preset 3, RMS at 10 / 100: -41.62 / -24.73 dBFS, peak 0.1004, roughness 1.42 to 1.41
+  Preset 4, RMS at 10 / 100: -41.79 / -24.86 dBFS, peak 0.1910, roughness 0.55 to 0.56
+  Preset 5, RMS at 10 / 100: -42.26 / -25.40 dBFS, peak 0.1840, roughness 0.26 to 0.63
+  Preset 6, RMS at 10 / 100: -41.63 / -24.77 dBFS, peak 0.1856, roughness 0.28 to 1.21
+  White / pink / fan checks, largest pink error 0.41 dB
+  Filtered at   300 Hz: -2.92 dB relative to 50 Hz
+  Filtered at   754 Hz: -2.99 dB relative to 50 Hz
+  Filtered at  1897 Hz: -3.01 dB relative to 50 Hz
+  Filtered at  4772 Hz: -3.01 dB relative to 50 Hz
+  Filtered at 12000 Hz: -3.01 dB relative to 50 Hz
+Rate 44100 Hz
+  Preset 0, RMS at 10 / 100: -42.23 / -25.57 dBFS, peak 0.1882, roughness 0.15 to 0.29
+  Preset 1, RMS at 10 / 100: -42.42 / -25.56 dBFS, peak 0.1737, roughness 0.52 to 0.96
+  Preset 2, RMS at 10 / 100: -41.80 / -25.51 dBFS, peak 0.1902, roughness 0.30 to 0.59
+  Preset 3, RMS at 10 / 100: -41.62 / -24.73 dBFS, peak 0.1004, roughness 1.41 to 1.41
+  Preset 4, RMS at 10 / 100: -41.71 / -24.91 dBFS, peak 0.1910, roughness 0.53 to 0.54
+  Preset 5, RMS at 10 / 100: -42.26 / -25.44 dBFS, peak 0.1837, roughness 0.27 to 0.65
+  Preset 6, RMS at 10 / 100: -41.63 / -24.79 dBFS, peak 0.1852, roughness 0.29 to 1.22
+  White / pink / fan checks, largest pink error 0.46 dB
+  Filtered at   300 Hz: -2.91 dB relative to 50 Hz
+  Filtered at   754 Hz: -2.99 dB relative to 50 Hz
+  Filtered at  1897 Hz: -3.01 dB relative to 50 Hz
+  Filtered at  4772 Hz: -3.01 dB relative to 50 Hz
+  Filtered at 12000 Hz: -3.01 dB relative to 50 Hz
+0 failures. Mixer state: 912 bytes.
+mix_test.c
+PASS 44100 Hz: both modes, envelopes, motion, phase, trims, transitions
+PASS 48000 Hz: both modes, envelopes, motion, phase, trims, transitions
+PASS 52920 matrix cases. Mixer 912 bytes.
+Peak absolute PCM 6002 / 32768 (0.18317 full scale).
+settings.c
+settings_test.c
+Generating Code...
+Settings passed: UTF-8, privacy, validation, I/O failures, interrupted save, 10000 fuzz cases (9884 rejected), test cleanup.
+device_test.c
+Passed 10 s and 15 min sample fades, quiet level, cancellation and tail.
+10,000 full start/stop cycles, handles 97 -> 97.
+Passed queue, fades, concurrent mixes, stalls, cleanup and restart.
+startup.c
+startup_test.c
+Generating Code...
+Isolated startup tests passed: quoting, opt-out, re-enable, external deletion, conflict, move.
+drift.c
+panel.c
+options.c
+player.c
+startup.c
+settings.c
+Generating Code...
+Tray only: 1328 KiB private resident, 1852 KiB private commit, 11876 KiB total resident
+Tray with silent DSP: 1376 KiB private resident, 1908 KiB private commit, 12120 KiB total resident
+Initial controls: 1392 KiB private resident, 1936 KiB private commit, 12796 KiB total resident
+Minimal controls: 1744 KiB private resident, 2412 KiB private commit, 16504 KiB total resident
+Full controls after all pages: 1752 KiB private resident, 2336 KiB private commit, 16692 KiB total resident
+Passed. Silent UI, no physical output.
+
+===== compare.txt =====
+Comparing v1.2 /O1 against v1.3 Classic /O1, both with Windows UCRT.
+render.c
+main.c
+Generating Code...
+render.c
+main.c
+Generating Code...
+PASS memcmp: 41227200 samples, 82454400 bytes, 63000 blocks, 7 presets, 48/44.1 kHz
+
+===== compare_o2.log =====
+Comparing v1.2 /O1 against v1.3 Classic /O2, both with Windows UCRT.
+render.c
+main.c
+Generating Code...
+render.c
+main.c
+Generating Code...
+PASS memcmp: 41227200 samples, 82454400 bytes, 63000 blocks, 7 presets, 48/44.1 kHz
+
+===== device8.txt =====
+Accelerated eight-hour simulated output, 48 kHz mono, 16 ms FIFO, seed 0x5eed42.
+One mix per minute, all seven voices, 15-minute final fade. No audio device.
+Test process       private KiB  working KiB   handles
+before        0         1144         6916       101
+running       1         1180         6964       104
+running      60         1180         6964       104
+running     120         1180         6964       104
+running     180         1180         6964       104
+running     240         1180         6964       104
+running     300         1180         6964       104
+running     360         1180         6964       104
+running     420         1180         6964       104
+running     480         1180         6964       104
+after       480         1144         6944       101
+480 active checks: private 1180..1180 KiB, working 6964..6964 KiB, handles 104.
+PASS 1800000 FIFO blocks returned, 1382400000 samples, peak 6213/32768, silent stop tail, 12344 ms elapsed.
+
+===== audio24.txt =====
+PASS 44100 Hz: both modes, envelopes, motion, phase, trims, transitions
+PASS 48000 Hz: both modes, envelopes, motion, phase, trims, transitions
+PASS 52920 matrix cases. Mixer 912 bytes.
+PASS 24 h at 48000 Hz: 4147200000 samples, 5400000 blocks, checksum 9389e3de
+Peak absolute PCM 6426 / 32768 (0.19611 full scale).
+
+===== stress.txt =====
+Tray only: 1268 KiB private resident, 1764 KiB private commit, 11828 KiB total resident
+Tray with silent DSP: 1324 KiB private resident, 1824 KiB private commit, 12080 KiB total resident
+Initial controls: 1336 KiB private resident, 1844 KiB private commit, 12756 KiB total resident
+Minimal controls: 1684 KiB private resident, 2316 KiB private commit, 16488 KiB total resident
+Full controls after all pages: 1684 KiB private resident, 2316 KiB private commit, 16628 KiB total resident
+100 cycles, 182 handles, 27 GDI, 19 USER
+200 cycles, 182 handles, 27 GDI, 19 USER
+300 cycles, 182 handles, 27 GDI, 19 USER
+400 cycles, 182 handles, 27 GDI, 19 USER
+500 cycles, 182 handles, 27 GDI, 19 USER
+600 cycles, 183 handles, 27 GDI, 19 USER
+700 cycles, 183 handles, 27 GDI, 19 USER
+800 cycles, 183 handles, 27 GDI, 19 USER
+900 cycles, 183 handles, 27 GDI, 19 USER
+1000 cycles, 183 handles, 27 GDI, 19 USER
+After 1000 panel cycles: 1712 KiB private resident, 2344 KiB private commit, 16812 KiB total resident
+1000 panel cycles in 38421 ms
+Random controls seed 5eaf0001
+Control burst in 47 ms
+Handles on receiving asynchronous stop: 185
+100000 controls including 10000 profile loads. Handles 182 -> 183
+Passed. Silent UI, no physical output.
+
+===== instance.txt =====
+First tray window detected after 78 ms, including process launch.
+Second ordinary launch opened the original hidden controls. Duplicate startup stayed in the tray.
+109 Start sound
+110 Settings
+200 Brown noise, selected. A deep, steady rumble. You may find it soothing when sharper sounds feel tiring.
+206 Filtered broadband. A wide wash of noise. Move the cutoff slider left to soften the higher frequencies.
+220 Volume, 2%
+221 Tone, 40%
+Test quit completed in 48 ms, including command launch.
+
+===== timing.txt =====
+Timing, idle: 1272 KiB private resident, 1772 KiB private commit, 11796 KiB total resident
+Step 1, handles 156, single: 1328 KiB private resident, 1832 KiB private commit, 11992 KiB total resident
+Step 2, handles 156, single: 1328 KiB private resident, 1832 KiB private commit, 12000 KiB total resident
+Step 3, handles 156, single: 1328 KiB private resident, 1832 KiB private commit, 12000 KiB total resident
+Step 4, handles 156, single: 1328 KiB private resident, 1832 KiB private commit, 12000 KiB total resident
+Step 5, handles 156, single: 1276 KiB private resident, 1740 KiB private commit, 11948 KiB total resident
+Step 6, handles 156, single: 1276 KiB private resident, 1740 KiB private commit, 11948 KiB total resident
+Step 7, handles 156, single: 1276 KiB private resident, 1740 KiB private commit, 11948 KiB total resident
+Step 8, handles 156, mix: 1276 KiB private resident, 1740 KiB private commit, 11948 KiB total resident
+46.875 CPU ms in 48094 ms, 0.0975% of one logical CPU, 0.00406% of 24 logical CPUs.
+Passed. Silent UI, no physical output.
+
+===== final-time.txt =====
+Timing, idle: 1268 KiB private resident, 1760 KiB private commit, 11804 KiB total resident
+Step 1, handles 160, single: 1316 KiB private resident, 1816 KiB private commit, 11992 KiB total resident
+Step 2, handles 160, single: 1316 KiB private resident, 1816 KiB private commit, 12000 KiB total resident
+Step 3, handles 160, single: 1316 KiB private resident, 1816 KiB private commit, 12000 KiB total resident
+Step 4, handles 160, single: 1316 KiB private resident, 1816 KiB private commit, 12000 KiB total resident
+Step 5, handles 160, single: 1264 KiB private resident, 1724 KiB private commit, 11948 KiB total resident
+Step 6, handles 160, single: 1264 KiB private resident, 1724 KiB private commit, 11948 KiB total resident
+Step 7, handles 160, single: 1264 KiB private resident, 1724 KiB private commit, 11948 KiB total resident
+Step 8, handles 160, mix: 1264 KiB private resident, 1724 KiB private commit, 11948 KiB total resident
+31.250 CPU ms in 48062 ms, 0.0650% of one logical CPU, 0.00271% of 24 logical CPUs.
+Passed. Silent UI, no physical output.
+
+===== debug.txt =====
+drift.c
+panel.c
+options.c
+startup.c
+settings.c
+player.c
+Generating Code...
+drift.c
+panel.c
+options.c
+startup.c
+settings.c
+player.c
+Generating Code...
+Tray only: 1380 KiB private resident, 1916 KiB private commit, 12312 KiB total resident
+Tray with silent DSP: 1444 KiB private resident, 1980 KiB private commit, 12612 KiB total resident
+Initial controls: 1460 KiB private resident, 2012 KiB private commit, 13308 KiB total resident
+Minimal controls: 1792 KiB private resident, 2476 KiB private commit, 17028 KiB total resident
+Full controls after all pages: 1816 KiB private resident, 2476 KiB private commit, 17184 KiB total resident
+Passed. Silent UI, no physical output.
+
+===== diag-sound-v13.txt =====
+Rate 48000 Hz
+  Preset 0, RMS at 10 / 100: -42.27 / -25.52 dBFS, peak 0.1881, roughness 0.14 to 0.28
+  Preset 1, RMS at 10 / 100: -42.43 / -25.54 dBFS, peak 0.1747, roughness 0.51 to 0.94
+  Preset 2, RMS at 10 / 100: -42.16 / -25.35 dBFS, peak 0.1902, roughness 0.29 to 0.57
+  Preset 3, RMS at 10 / 100: -41.62 / -24.73 dBFS, peak 0.1004, roughness 1.42 to 1.41
+  Preset 4, RMS at 10 / 100: -41.79 / -24.86 dBFS, peak 0.1910, roughness 0.55 to 0.56
+  Preset 5, RMS at 10 / 100: -42.26 / -25.40 dBFS, peak 0.1840, roughness 0.26 to 0.63
+  Preset 6, RMS at 10 / 100: -41.63 / -24.77 dBFS, peak 0.1856, roughness 0.28 to 1.21
+  White / pink / fan checks, largest pink error 0.41 dB
+  Filtered at   300 Hz: -2.92 dB relative to 50 Hz
+  Filtered at   754 Hz: -2.99 dB relative to 50 Hz
+  Filtered at  1897 Hz: -3.01 dB relative to 50 Hz
+  Filtered at  4772 Hz: -3.01 dB relative to 50 Hz
+  Filtered at 12000 Hz: -3.01 dB relative to 50 Hz
+Rate 44100 Hz
+  Preset 0, RMS at 10 / 100: -42.23 / -25.57 dBFS, peak 0.1882, roughness 0.15 to 0.29
+  Preset 1, RMS at 10 / 100: -42.42 / -25.56 dBFS, peak 0.1737, roughness 0.52 to 0.96
+  Preset 2, RMS at 10 / 100: -41.80 / -25.51 dBFS, peak 0.1902, roughness 0.30 to 0.59
+  Preset 3, RMS at 10 / 100: -41.62 / -24.73 dBFS, peak 0.1004, roughness 1.41 to 1.41
+  Preset 4, RMS at 10 / 100: -41.71 / -24.91 dBFS, peak 0.1910, roughness 0.53 to 0.54
+  Preset 5, RMS at 10 / 100: -42.26 / -25.44 dBFS, peak 0.1837, roughness 0.27 to 0.65
+  Preset 6, RMS at 10 / 100: -41.63 / -24.79 dBFS, peak 0.1852, roughness 0.29 to 1.22
+  White / pink / fan checks, largest pink error 0.46 dB
+  Filtered at   300 Hz: -2.91 dB relative to 50 Hz
+  Filtered at   754 Hz: -2.99 dB relative to 50 Hz
+  Filtered at  1897 Hz: -3.01 dB relative to 50 Hz
+  Filtered at  4772 Hz: -3.01 dB relative to 50 Hz
+  Filtered at 12000 Hz: -3.01 dB relative to 50 Hz
+0 failures. Mixer state: 912 bytes.
+
+===== diag-settings-v13.txt =====
+Settings passed: UTF-8, privacy, validation, I/O failures, interrupted save, 10000 fuzz cases (9884 rejected), test cleanup.
+
+===== diag-startup-v13.txt =====
+Isolated startup tests passed: quoting, opt-out, re-enable, external deletion, conflict, move.
+
+===== last-tests.txt =====
+device_test.c
+Passed 10 s and 15 min sample fades, quiet level, cancellation and tail.
+10,000 full start/stop cycles, handles 101 -> 101.
+Passed queue, fades, concurrent mixes, stalls, cleanup and restart.
+mix_test.c
+PASS 44100 Hz: both modes, envelopes, motion, phase, trims, transitions
+PASS 48000 Hz: both modes, envelopes, motion, phase, trims, transitions
+PASS 52920 matrix cases. Mixer 912 bytes.
+Peak absolute PCM 6002 / 32768 (0.18317 full scale).
+
+===== ui-asan.txt =====
+drift.c
+panel.c
+options.c
+startup.c
+settings.c
+player.c
+Generating Code...
+Tray only: 44124 KiB private resident, 90980 KiB private commit, 55812 KiB total resident
+Tray with silent DSP: 44724 KiB private resident, 91956 KiB private commit, 56676 KiB total resident
+Initial controls: 45576 KiB private resident, 92896 KiB private commit, 58180 KiB total resident
+Minimal controls: 49272 KiB private resident, 99396 KiB private commit, 65324 KiB total resident
+Full controls after all pages: 50820 KiB private resident, 100008 KiB private commit, 67044 KiB total resident
+100 cycles, 189 handles, 27 GDI, 19 USER
+200 cycles, 189 handles, 27 GDI, 19 USER
+300 cycles, 189 handles, 27 GDI, 19 USER
+400 cycles, 189 handles, 27 GDI, 19 USER
+500 cycles, 189 handles, 27 GDI, 19 USER
+600 cycles, 189 handles, 27 GDI, 19 USER
+700 cycles, 190 handles, 27 GDI, 19 USER
+800 cycles, 190 handles, 27 GDI, 19 USER
+900 cycles, 190 handles, 27 GDI, 19 USER
+1000 cycles, 190 handles, 27 GDI, 19 USER
+After 1000 panel cycles: 85628 KiB private resident, 138256 KiB private commit, 102040 KiB total resident
+1000 panel cycles in 41579 ms
+Random controls seed 5eaf0001
+Control burst in 609 ms
+Handles on receiving asynchronous stop: 192
+100000 controls including 10000 profile loads. Handles 189 -> 190
+Passed. Silent UI, no physical output.

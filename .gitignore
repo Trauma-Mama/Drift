@@ -1,0 +1,15 @@
+/build/
+/build-*/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.res
+*.zip
+*.reg
+settings.ini
+settings.tmp
+Thumbs.db
+Desktop.ini
